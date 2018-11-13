@@ -3,8 +3,8 @@ For example, we have empty USB disk for 4GB and we want to install archlinux x86
 1. Login as _root_ in your system and run `blkid` in your console.
 2. Don't clear screen. Insert USB disk and run `blkid` again.
 3. Compare ouputs of this commands and find your USB disk. Copy or remember it's link (It looks like `/dev/s**`). 
-4. For example, it's `/dev/sdd`. Run `cfdisk -z /dev/sdd`. Make one partition. (new, enter, enter, write, yes, exit)
-5. Mount it. Run `mount /dev/sdd /mnt/mnt`. Of course, replace `/dev/sdd` with **your** link and (if you want) with your dir.
+4. For example, it's `/dev/sdd`. Run `cfdisk -z /dev/sdd`. Make one partition (choosing `dos` type). `(new, enter, enter, write, yes, exit)`
+5. Mount it. (Run `mount /dev/sdd /mnt/mnt`. Of course, replace `/dev/sdd` with **your** link and (if you want) with your dir.)
 
 ### Execute `./install_sys.sh` and answer questions.
 1. Run `cd ./linux_install`. Replace `./linux_install` with **your** path.
